@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giới thiệu – Berry Bliss Bakery</title>
+  <meta name="description" content="Câu chuyện của Berry Bliss Bakery, ba giá trị cốt lõi: nguyên liệu tự nhiên, làm thủ công, phục vụ tận tâm và những thành viên thực hiện dự án.">
+  <!-- Favicon tạm dùng logo nhỏ. TODO: thay bằng assets/images/logo/favicon.png khi có -->
+  <link rel="icon" type="image/png" href="assets/images/logo/logo-nho.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+  <!-- ================= HEADER (giống nhau ở 5 trang) ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">
+        <img src="assets/images/logo/logo.png" alt="Berry Bliss Bakery – về trang chủ" width="281" height="192">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Mở menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Menu chính">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Trang chủ</a></li>
+          <li><a class="nav__link nav__link--active" href="about.html" aria-current="page">Giới thiệu</a></li>
+          <li><a class="nav__link" href="detail.html">Chi tiết</a></li>
+          <li><a class="nav__link" href="menu.html">Thực đơn</a></li>
+          <li><a class="nav__link" href="contact.html">Liên hệ</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="contact.html#dat-banh">Đặt bánh ngay</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= PAGE HEADER + BREADCRUMB ================= -->
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a class="breadcrumb__link" href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb__item breadcrumb__item--current" aria-current="page">Giới thiệu</li>
+          </ol>
+        </nav>
+        <h1 class="page-header__title">Giới thiệu</h1>
+      </div>
+    </section>
+
+    <!-- ================= CÂU CHUYỆN TIỆM (chữ trái, ảnh phải) ================= -->
+    <section class="section" aria-labelledby="story-title">
+      <div class="container grid split split--reverse">
+        <div class="split__content">
+          <p class="eyebrow">Từ căn bếp nhỏ</p>
+          <h2 id="story-title">Câu chuyện của tiệm</h2>
+          <p>Berry Bliss Bakery ra đời từ niềm yêu thích những chiếc bánh làm bằng tay của một nhóm bạn trẻ. Những mẻ bánh đầu tiên được nướng trong căn bếp gia đình, tặng bạn bè vào dịp sinh nhật – và rồi lời khen cứ thế lan rộng.</p>
+          <p>Hôm nay, tiệm vẫn giữ nguyên cách làm ấy: bột được nhào và ủ chậm qua đêm, bơ được cán gấp từng lớp, kem được đánh mới cho từng chiếc bánh. Chúng mình không chạy theo số lượng, mà chọn làm ít hơn để mỗi chiếc bánh đều tròn vị.</p>
+          <p>Chiếc nơ đỏ trên logo là lời hứa của tiệm: mỗi chiếc bánh trao đi giống như một món quà được gói ghém bằng sự chăm chút.</p>
+          <a class="btn btn--primary" href="menu.html">Xem thực đơn</a>
+        </div>
+        <div class="split__media">
+          <img class="split__image" src="assets/images/khong-gian/quay-banh.jpg" alt="Quầy bánh của tiệm với kệ bánh mì và tủ kính trưng bày" width="1400" height="933" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GIÁ TRỊ CỐT LÕI ================= -->
+    <section class="section" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title" id="values-title">Giá trị cốt lõi</h2>
+          <p class="section-heading__subtitle">Ba điều chúng mình luôn giữ trong mỗi mẻ bánh</p>
+        </div>
+
+        <ul class="value-grid">
+          <li>
+            <article class="value-card">
+              <div class="value-card__header">
+                <span class="value-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6 2.4-.5 4.9-2 5.9-3"/></svg>
+                </span>
+                <h3 class="value-card__title">Nguyên liệu tự nhiên</h3>
+              </div>
+              <p class="value-card__text">Bột mì chọn lọc, bơ sữa nguyên chất, trái cây tươi theo mùa. Không dùng chất bảo quản hay hương liệu tổng hợp.</p>
+            </article>
+          </li>
+          <li>
+            <article class="value-card">
+              <div class="value-card__header">
+                <span class="value-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+                </span>
+                <h3 class="value-card__title">Làm thủ công</h3>
+              </div>
+              <p class="value-card__text">Từng ổ bánh được nhào, tạo hình và trang trí bằng tay, nướng mới mỗi ngày với số lượng vừa đủ.</p>
+            </article>
+          </li>
+          <li>
+            <article class="value-card">
+              <div class="value-card__header">
+                <span class="value-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                </span>
+                <h3 class="value-card__title">Phục vụ tận tâm</h3>
+              </div>
+              <p class="value-card__text">Lắng nghe từng yêu cầu, tư vấn mẫu bánh phù hợp và giao bánh đúng hẹn như chính món quà của mình.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= THÀNH VIÊN NHÓM (card grid) ================= -->
+    <section class="section section--surface" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title" id="team-title">Thành viên nhóm</h2>
+          <p class="section-heading__subtitle">Những người thực hiện dự án</p>
+        </div>
+
+        <ul class="team-grid">
+          <li>
+            <article class="team-card">
+              <img class="team-card__avatar" src="assets/images/nhom/thanh-vien-1.jpg" alt="Ảnh chân dung Nguyễn Trần Gia Đạt" width="400" height="400" loading="lazy">
+              <h3 class="team-card__name">Nguyễn Trần Gia Đạt</h3>
+              <p class="team-card__role">Lập trình &amp; Thiết kế giao diện</p>
+              <!-- TODO: thay href bằng link mạng xã hội của thành viên -->
+              <div class="social">
+                <a class="social__link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook của Nguyễn Trần Gia Đạt (mở tab mới)">
+                  <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a class="social__link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram của Nguyễn Trần Gia Đạt (mở tab mới)">
+                  <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+                </a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="team-card">
+              <img class="team-card__avatar" src="assets/images/nhom/thanh-vien-2.jpg" alt="Ảnh chân dung Nguyễn Ngọc Quỳnh Anh" width="400" height="400" loading="lazy">
+              <h3 class="team-card__name">Nguyễn Ngọc Quỳnh Anh</h3>
+              <p class="team-card__role">Kiến trúc thông tin</p>
+              <div class="social">
+                <a class="social__link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook của Nguyễn Ngọc Quỳnh Anh (mở tab mới)">
+                  <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a class="social__link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram của Nguyễn Ngọc Quỳnh Anh (mở tab mới)">
+                  <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+                </a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="team-card">
+              <img class="team-card__avatar" src="assets/images/nhom/thanh-vien-3.jpg" alt="Ảnh chân dung Lê Hương Mơ" width="400" height="400" loading="lazy">
+              <h3 class="team-card__name">Lê Hương Mơ</h3>
+              <p class="team-card__role">Nghiên cứu người dùng &amp; Persona</p>
+              <div class="social">
+                <a class="social__link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook của Lê Hương Mơ (mở tab mới)">
+                  <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a class="social__link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram của Lê Hương Mơ (mở tab mới)">
+                  <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+                </a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="team-card">
+              <img class="team-card__avatar" src="assets/images/nhom/thanh-vien-4.jpg" alt="Ảnh chân dung Hà Thị Trang Đài" width="400" height="400" loading="lazy">
+              <h3 class="team-card__name">Hà Thị Trang Đài</h3>
+              <p class="team-card__role">Nội dung &amp; Kiểm thử</p>
+              <div class="social">
+                <a class="social__link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook của Hà Thị Trang Đài (mở tab mới)">
+                  <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a class="social__link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram của Hà Thị Trang Đài (mở tab mới)">
+                  <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+                </a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (giống nhau ở 5 trang) ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="footer__logo" href="index.html">
+            <img src="assets/images/logo/logo.png" alt="Berry Bliss Bakery – về trang chủ" width="281" height="192" loading="lazy">
+          </a>
+          <p class="footer__text">Tiệm bánh thủ công với bánh mì lên men tự nhiên, bánh ngọt Pháp và bánh kem thiết kế, làm mới mỗi ngày.</p>
+        </div>
+
+        <nav aria-label="Liên kết nhanh">
+          <h2 class="footer__title">Liên kết nhanh</h2>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">Trang chủ</a></li>
+            <li><a class="footer__link" href="about.html">Giới thiệu</a></li>
+            <li><a class="footer__link" href="detail.html">Chi tiết</a></li>
+            <li><a class="footer__link" href="menu.html">Thực đơn</a></li>
+            <li><a class="footer__link" href="contact.html">Liên hệ</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="footer__title">Thông tin tiệm</h2>
+          <ul class="footer__list">
+            <li>Địa chỉ: 26 Lê Duẩn, P. Bến Nghé, Quận 1, TP. Hồ Chí Minh</li>
+            <li>Giờ mở cửa: 08:30 – 22:00 (mở cửa hằng ngày)</li>
+            <li>Hotline/Zalo: <a class="footer__link" href="tel:0901234567">0901 234 567</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__title">Mạng xã hội</h2>
+          <!-- TODO: thay href bằng [LINK] Facebook, Instagram của tiệm -->
+          <div class="social">
+            <a class="social__link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook của tiệm (mở tab mới)">
+              <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a class="social__link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram của tiệm (mở tab mới)">
+              <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+            </a>
+          </div>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="contact.html#faq">FAQ</a></li>
+            <li><a class="footer__link" href="contact.html#faq">Giao hàng</a></li>
+            <li><a class="footer__link" href="contact.html#faq">Đổi trả</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Mục "Nguồn hình ảnh" (chỉ có ở about.html). TODO: điền nguồn cụ thể cho từng ảnh sưu tầm -->
+      <section class="footer__sources" aria-labelledby="sources-title">
+        <h2 class="footer__sources-title" id="sources-title">Nguồn hình ảnh</h2>
+        <ul class="footer__sources-list">
+          <li>Ảnh quầy bánh: Andy Li – <a class="footer__link" href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a>.</li>
+          <li>Ảnh món bánh, đồ uống, banner: [NGUỒN ẢNH – nhóm điền tên trang/tác giả].</li>
+          <li>Ảnh mẫu bánh kem (banh-kem/mau-01 → mau-06): [NGUỒN ẢNH – nhóm điền tên trang/tác giả].</li>
+          <li>Logo Berry Bliss Bakery: [NGUỒN LOGO – nhóm tự thiết kế hoặc công cụ đã dùng].</li>
+          <li>Video công thức: kênh Whisk Takers (YouTube).</li>
+        </ul>
+      </section>
+
+      <div class="footer__bottom">
+        <p>© 2026 Berry Bliss Bakery – Đồ án môn Thiết kế Web cơ bản.</p>
+        <p>Hình ảnh: nhóm sưu tầm cho mục đích học tập.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

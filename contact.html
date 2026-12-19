@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ &amp; Đặt bánh – Berry Bliss Bakery</title>
+  <meta name="description" content="Đặt bánh thiết kế theo yêu cầu tại Berry Bliss Bakery, xem địa chỉ tiệm, bản đồ Google Maps và câu hỏi thường gặp về giao hàng, bảo quản bánh.">
+  <!-- Favicon tạm dùng logo nhỏ. TODO: thay bằng assets/images/logo/favicon.png khi có -->
+  <link rel="icon" type="image/png" href="assets/images/logo/logo-nho.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+  <!-- ================= HEADER (giống nhau ở 5 trang) ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">
+        <img src="assets/images/logo/logo.png" alt="Berry Bliss Bakery – về trang chủ" width="281" height="192">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Mở menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Menu chính">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Trang chủ</a></li>
+          <li><a class="nav__link" href="about.html">Giới thiệu</a></li>
+          <li><a class="nav__link" href="detail.html">Chi tiết</a></li>
+          <li><a class="nav__link" href="menu.html">Thực đơn</a></li>
+          <li><a class="nav__link nav__link--active" href="contact.html" aria-current="page">Liên hệ</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="contact.html#dat-banh">Đặt bánh ngay</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= PAGE HEADER + BREADCRUMB ================= -->
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a class="breadcrumb__link" href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb__item breadcrumb__item--current" aria-current="page">Liên hệ</li>
+          </ol>
+        </nav>
+        <h1 class="page-header__title">Liên hệ &amp; Đặt bánh</h1>
+        <p class="page-header__meta">Gửi yêu cầu đặt bánh trước 24–48 giờ hoặc nhắn cho tiệm để được tư vấn</p>
+      </div>
+    </section>
+
+    <!-- ================= FORM ĐẶT BÁNH + THÔNG TIN TIỆM ================= -->
+    <section class="section" aria-label="Form đặt bánh và thông tin tiệm">
+      <div class="container grid">
+        <!-- Cột trái: Form tương tác -->
+        <div class="contact__form card">
+          <h2 class="card__title">Gửi yêu cầu đặt bánh</h2>
+
+          <!-- novalidate: tắt bong bóng lỗi mặc định của trình duyệt để JS hiện lỗi tiếng Việt ngay dưới từng ô -->
+          <form id="dat-banh" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="ho-ten">Họ và tên <span class="form__required" aria-hidden="true">*</span></label>
+                <input class="form__input" id="ho-ten" name="ho-ten" type="text" placeholder="Nguyễn Văn A" autocomplete="name" required aria-describedby="ho-ten-error">
+                <p class="form__error" id="ho-ten-error" aria-live="polite"></p>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="so-dien-thoai">Số điện thoại <span class="form__required" aria-hidden="true">*</span></label>
+                <input class="form__input" id="so-dien-thoai" name="so-dien-thoai" type="tel" placeholder="09xx xxx xxx" autocomplete="tel" required aria-describedby="so-dien-thoai-error">
+                <p class="form__error" id="so-dien-thoai-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="email">Email</label>
+              <input class="form__input" id="email" name="email" type="email" placeholder="email@example.com" autocomplete="email" aria-describedby="email-error">
+              <p class="form__error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="loai-banh">Loại bánh</label>
+                <select class="form__input" id="loai-banh" name="loai-banh">
+                  <option value="">-- Chọn loại bánh --</option>
+                  <option value="banh-kem">Bánh kem</option>
+                  <option value="cupcake">Cupcake</option>
+                  <option value="banh-mi">Bánh mì</option>
+                  <option value="banh-ngot-phap">Bánh ngọt Pháp</option>
+                  <option value="banh-theo-mua">Bánh theo mùa</option>
+                </select>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="ngay-nhan">Ngày nhận bánh <span class="form__required" aria-hidden="true">*</span></label>
+                <!-- JS tự gán thuộc tính min = hôm nay + 2 ngày -->
+                <input class="form__input" id="ngay-nhan" name="ngay-nhan" type="date" required aria-describedby="ngay-nhan-hint ngay-nhan-error">
+                <p class="form__hint" id="ngay-nhan-hint">Đặt trước tối thiểu 24–48 giờ.</p>
+                <p class="form__error" id="ngay-nhan-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <fieldset class="form__group">
+                <legend class="form__label">Kích thước</legend>
+                <div class="form__options">
+                  <label class="form__option">
+                    <input type="radio" name="kich-thuoc" value="16 cm" checked>
+                    <span>16 cm</span>
+                  </label>
+                  <label class="form__option">
+                    <input type="radio" name="kich-thuoc" value="20 cm">
+                    <span>20 cm</span>
+                  </label>
+                  <label class="form__option">
+                    <input type="radio" name="kich-thuoc" value="24 cm">
+                    <span>24 cm</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="form__group">
+                <label class="form__label" for="so-luong">Số lượng</label>
+                <div class="qty">
+                  <button class="qty__btn" type="button" data-action="decrease" aria-label="Giảm số lượng">−</button>
+                  <input class="qty__input" id="so-luong" name="so-luong" type="number" min="1" max="50" value="1" aria-describedby="so-luong-error">
+                  <button class="qty__btn" type="button" data-action="increase" aria-label="Tăng số lượng">+</button>
+                </div>
+                <p class="form__error" id="so-luong-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="loi-nhan">Yêu cầu trang trí / lời nhắn</label>
+              <textarea class="form__input" id="loi-nhan" name="loi-nhan" placeholder="Ví dụ: viết chữ Happy Birthday, chọn mẫu mau-01, ít ngọt..."></textarea>
+            </div>
+
+            <div class="form__group">
+              <label class="form__check">
+                <input id="dong-y" name="dong-y" type="checkbox" required aria-describedby="dong-y-error">
+                <span>Tôi đồng ý để Berry Bliss Bakery liên hệ xác nhận đơn đặt bánh. <span class="form__required" aria-hidden="true">*</span></span>
+              </label>
+              <p class="form__error" id="dong-y-error" aria-live="polite"></p>
+            </div>
+
+            <button class="btn btn--primary" type="submit">Gửi yêu cầu</button>
+          </form>
+
+          <!-- Khung thông báo sau khi gửi hợp lệ (JS hiện ra, không gửi dữ liệu đi đâu) -->
+          <div class="form-success" id="form-success" hidden tabindex="-1" role="status" aria-live="polite">
+            <h3 class="form-success__title">✓ Đã tiếp nhận yêu cầu của bạn. Tiệm sẽ liên hệ xác nhận sớm.</h3>
+            <dl class="form-success__summary" id="success-summary"></dl>
+            <p class="form-success__contact">
+              Cần hỗ trợ gấp? Gọi/nhắn Zalo <a href="tel:0901234567">0901 234 567</a> hoặc nhắn qua
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a> /
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Cột phải: Thông tin tiệm + Lưu ý khi đặt bánh -->
+        <aside class="contact__aside" aria-label="Thông tin liên hệ và lưu ý">
+          <div class="card">
+            <h2 class="card__title">Thông tin tiệm</h2>
+            <p><strong>Berry Bliss Bakery</strong></p>
+            <ul class="info-list">
+              <li class="info-list__item">
+                <span class="info-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div><strong>Địa chỉ:</strong> 26 Lê Duẩn, P. Bến Nghé, Quận 1, TP. Hồ Chí Minh</div>
+              </li>
+              <li class="info-list__item">
+                <span class="info-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </span>
+                <div><strong>Giờ mở cửa:</strong> 08:30 – 22:00 (mở cửa hằng ngày)</div>
+              </li>
+              <li class="info-list__item">
+                <span class="info-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2.1z"/></svg>
+                </span>
+                <div><strong>Hotline / Zalo:</strong> <a href="tel:0901234567">0901 234 567</a></div>
+              </li>
+              <li class="info-list__item">
+                <span class="info-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                <div><strong>Email:</strong> <a href="mailto:berryblissbakery@gmail.com">berryblissbakery@gmail.com</a></div>
+              </li>
+            </ul>
+
+            <!-- TODO: thay href bằng [LINK] Facebook, Instagram của tiệm -->
+            <div class="social">
+              <a class="social__link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook của tiệm (mở tab mới)">
+                <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+              <a class="social__link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram của tiệm (mở tab mới)">
+                <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 class="card__title">Lưu ý khi đặt bánh</h2>
+            <ul class="note-list">
+              <li>Bánh kem thiết kế cần đặt trước tối thiểu 24–48 giờ.</li>
+              <li>Đơn được xác nhận sau khi tiệm liên hệ chốt mẫu và thời gian giao.</li>
+              <li>Vui lòng ghi rõ nếu người nhận bị dị ứng gluten, sữa, trứng hoặc các loại hạt.</li>
+              <li>Nếu cần đổi giờ nhận bánh, báo trước cho tiệm ít nhất 12 giờ.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= BẢN ĐỒ GOOGLE MAPS ================= -->
+    <section class="section section--surface" aria-labelledby="map-title">
+      <div class="container">
+        <h2 id="map-title">Bản đồ đường đi</h2>
+        <!-- Cách thay bản đồ đúng địa chỉ tiệm:
+             1. Mở Google Maps, tìm địa chỉ của tiệm.
+             2. Bấm "Chia sẻ" (Share) -> chọn tab "Nhúng bản đồ" (Embed a map).
+             3. Bấm "Sao chép HTML", lấy đường dẫn trong thuộc tính src="..." dán vào iframe bên dưới. -->
+        <div class="map-frame">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.447206019822!2d106.69560137570316!3d10.777019859181515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f38f9ed887b%3A0x14aded5703768989!2zRGluaCDEkOG7mWMgTOG6rXA!5e0!3m2!1svi!2s!4v1700000000000!5m2!1svi!2s" title="Bản đồ vị trí Berry Bliss Bakery (địa điểm mẫu)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CÂU HỎI THƯỜNG GẶP (ACCORDION FAQ) ================= -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title">Câu hỏi thường gặp</h2>
+
+        <div class="accordion">
+          <!-- Câu đầu mở sẵn: aria-expanded="true" và panel KHÔNG có thuộc tính hidden -->
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+                Đặt bánh cần trước bao lâu?
+              </button>
+            </h3>
+            <div class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+              <p>Bánh mì và bánh ngọt Pháp luôn có sẵn mỗi sáng tại quầy. Với bánh kem thiết kế hoặc đơn số lượng lớn, bạn vui lòng đặt trước 24–48 giờ để tiệm chuẩn bị nguyên liệu tươi và trang trí đúng ý.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                Tiệm có giao hàng không?
+              </button>
+            </h3>
+            <div class="accordion__panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>Tiệm nhận giao hàng tận nơi trong khu vực nội thành. Bánh kem được đặt trong hộp cứng kèm túi đá giữ lạnh. Trường hợp bánh bị hư hại do vận chuyển của tiệm, bạn chụp ảnh ngay khi nhận để tiệm hỗ trợ đổi trả hoặc hoàn tiền.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                Bảo quản bánh như thế nào?
+              </button>
+            </h3>
+            <div class="accordion__panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>Bánh kem và macaron bảo quản ngăn mát tủ lạnh (2–4 °C), dùng ngon nhất trong 2–3 ngày; nên lấy ra ngoài 15 phút trước khi ăn. Bánh mì sourdough và croissant giữ ở nhiệt độ phòng trong túi kín 1–2 ngày, nướng lại 3–5 phút ở 170 °C sẽ giòn thơm như mới ra lò.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (giống nhau ở 5 trang) ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="footer__logo" href="index.html">
+            <img src="assets/images/logo/logo.png" alt="Berry Bliss Bakery – về trang chủ" width="281" height="192" loading="lazy">
+          </a>
+          <p class="footer__text">Tiệm bánh thủ công với bánh mì lên men tự nhiên, bánh ngọt Pháp và bánh kem thiết kế, làm mới mỗi ngày.</p>
+        </div>
+
+        <nav aria-label="Liên kết nhanh">
+          <h2 class="footer__title">Liên kết nhanh</h2>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">Trang chủ</a></li>
+            <li><a class="footer__link" href="about.html">Giới thiệu</a></li>
+            <li><a class="footer__link" href="detail.html">Chi tiết</a></li>
+            <li><a class="footer__link" href="menu.html">Thực đơn</a></li>
+            <li><a class="footer__link" href="contact.html">Liên hệ</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="footer__title">Thông tin tiệm</h2>
+          <ul class="footer__list">
+            <li>Địa chỉ: 26 Lê Duẩn, P. Bến Nghé, Quận 1, TP. Hồ Chí Minh</li>
+            <li>Giờ mở cửa: 08:30 – 22:00 (mở cửa hằng ngày)</li>
+            <li>Hotline/Zalo: <a class="footer__link" href="tel:0901234567">0901 234 567</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__title">Mạng xã hội</h2>
+          <!-- TODO: thay href bằng [LINK] Facebook, Instagram của tiệm -->
+          <div class="social">
+            <a class="social__link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook của tiệm (mở tab mới)">
+              <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a class="social__link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram của tiệm (mở tab mới)">
+              <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+            </a>
+          </div>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="contact.html#faq">FAQ</a></li>
+            <li><a class="footer__link" href="contact.html#faq">Giao hàng</a></li>
+            <li><a class="footer__link" href="contact.html#faq">Đổi trả</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Berry Bliss Bakery – Đồ án môn Thiết kế Web cơ bản.</p>
+        <p>Hình ảnh: nhóm sưu tầm cho mục đích học tập.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

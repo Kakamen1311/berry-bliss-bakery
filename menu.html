@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thực đơn – Berry Bliss Bakery</title>
+  <meta name="description" content="Thực đơn Berry Bliss Bakery gồm bánh mì lên men tự nhiên, bánh ngọt Pháp, bánh theo mùa, đồ uống, bộ sưu tập bánh kem thiết kế và bảng giá tham khảo.">
+  <!-- Favicon tạm dùng logo nhỏ. TODO: thay bằng assets/images/logo/favicon.png khi có -->
+  <link rel="icon" type="image/png" href="assets/images/logo/logo-nho.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+  <!-- ================= HEADER (giống nhau ở 5 trang) ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">
+        <img src="assets/images/logo/logo.png" alt="Berry Bliss Bakery – về trang chủ" width="281" height="192">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Mở menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Menu chính">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Trang chủ</a></li>
+          <li><a class="nav__link" href="about.html">Giới thiệu</a></li>
+          <li><a class="nav__link" href="detail.html">Chi tiết</a></li>
+          <li><a class="nav__link nav__link--active" href="menu.html" aria-current="page">Thực đơn</a></li>
+          <li><a class="nav__link" href="contact.html">Liên hệ</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="contact.html#dat-banh">Đặt bánh ngay</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= PAGE HEADER + BREADCRUMB ================= -->
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a class="breadcrumb__link" href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb__item breadcrumb__item--current" aria-current="page">Thực đơn</li>
+          </ol>
+        </nav>
+        <h1 class="page-header__title">Thực đơn</h1>
+        <p class="page-header__meta">Nướng mới mỗi ngày · Chọn nhóm món bên dưới để lọc nhanh</p>
+      </div>
+    </section>
+
+    <!-- ================= TAB LỌC & LƯỚI SẢN PHẨM ================= -->
+    <section class="section" aria-labelledby="menu-list-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="menu-list-title">Danh sách món bánh và đồ uống</h2>
+
+        <!-- Thanh tab lọc (Local Navigation): JS đọc thuộc tính data-filter -->
+        <div class="filter" role="group" aria-label="Lọc thực đơn theo nhóm">
+          <button class="filter__btn filter__btn--active" type="button" data-filter="all" aria-pressed="true">Tất cả</button>
+          <button class="filter__btn" type="button" data-filter="banh-mi" aria-pressed="false">Bánh mì</button>
+          <button class="filter__btn" type="button" data-filter="banh-ngot" aria-pressed="false">Bánh ngọt</button>
+          <button class="filter__btn" type="button" data-filter="theo-mua" aria-pressed="false">Theo mùa</button>
+          <button class="filter__btn" type="button" data-filter="do-uong" aria-pressed="false">Đồ uống</button>
+        </div>
+        <p class="filter__status" id="filter-status" aria-live="polite">Đang hiển thị 13 món.</p>
+
+        <!-- Lưới sản phẩm: mỗi <li> có data-category khớp với data-filter ở trên -->
+        <ul class="product-grid" id="menu-grid">
+          <!-- Nhóm: Bánh mì -->
+          <li data-category="banh-mi">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/banh-mi/ciabatta.jpg" alt="Bánh mì Ciabatta cắt lát trên thớt gỗ" width="1000" height="1250" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Bánh mì Ciabatta</h3>
+                <p class="product-card__price">35.000đ</p>
+                <p class="product-card__allergens">Dị ứng: gluten</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Bánh mì Ciabatta</span></a>
+              </div>
+            </article>
+          </li>
+          <li data-category="banh-mi">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/banh-mi/baguette.jpg" alt="Ba ổ bánh mì Baguette trên thớt gỗ" width="736" height="981" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Bánh mì Baguette</h3>
+                <p class="product-card__price">25.000đ</p>
+                <p class="product-card__allergens">Dị ứng: gluten</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Bánh mì Baguette</span></a>
+              </div>
+            </article>
+          </li>
+          <li data-category="banh-mi">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/banh-mi/sourdough.jpg" alt="Ba ổ bánh mì Sourdough xếp chồng" width="736" height="1104" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Sourdough (lên men tự nhiên)</h3>
+                <p class="product-card__price">85.000đ</p>
+                <p class="product-card__allergens">Dị ứng: gluten</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Sourdough</span></a>
+              </div>
+            </article>
+          </li>
+
+          <!-- Nhóm: Bánh ngọt -->
+          <li data-category="banh-ngot">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/banh-ngot/croissant-pain-au-chocolat.jpg" alt="Croissant và Pain au chocolat trên đĩa" width="933" height="1400" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Croissant &amp; Pain au chocolat</h3>
+                <p class="product-card__price">45.000đ</p>
+                <p class="product-card__allergens">Dị ứng: gluten, bơ/sữa, trứng</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Croissant và Pain au chocolat</span></a>
+              </div>
+            </article>
+          </li>
+          <li data-category="banh-ngot">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/banh-ngot/eclair.jpg" alt="Bánh Éclair nhân kem phủ socola" width="736" height="1311" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Éclair</h3>
+                <p class="product-card__price">40.000đ</p>
+                <p class="product-card__allergens">Dị ứng: gluten, sữa, trứng</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Éclair</span></a>
+              </div>
+            </article>
+          </li>
+          <li data-category="banh-ngot">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/banh-ngot/profiterole.jpg" alt="Bánh su kem Profiterole phủ sốt socola" width="736" height="1104" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Profiterole</h3>
+                <p class="product-card__price">55.000đ</p>
+                <p class="product-card__allergens">Dị ứng: gluten, sữa, trứng</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Profiterole</span></a>
+              </div>
+            </article>
+          </li>
+          <li data-category="banh-ngot">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/banh-ngot/macaron.jpg" alt="Đĩa bánh macaron nhiều màu" width="1120" height="1400" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Macaron</h3>
+                <p class="product-card__price">30.000đ</p>
+                <p class="product-card__allergens">Dị ứng: hạnh nhân, trứng, sữa</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Macaron</span></a>
+              </div>
+            </article>
+          </li>
+
+          <!-- Nhóm: Theo mùa -->
+          <li data-category="theo-mua">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/theo-mua/banh-quy-gung.jpg" alt="Bánh quy gừng hình người trang trí đường" width="736" height="1318" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Bánh quy gừng</h3>
+                <p class="product-card__price">45.000đ</p>
+                <p class="product-card__allergens">Dị ứng: gluten, trứng, bơ/sữa</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Bánh quy gừng</span></a>
+              </div>
+            </article>
+          </li>
+          <li data-category="theo-mua">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/theo-mua/buche-de-noel.jpg" alt="Bánh khúc cây socola Bûche de Noël" width="736" height="736" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Bánh khúc cây Bûche de Noël</h3>
+                <p class="product-card__price">350.000đ</p>
+                <p class="product-card__allergens">Dị ứng: gluten, trứng, sữa</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Bánh khúc cây Bûche de Noël</span></a>
+              </div>
+            </article>
+          </li>
+
+          <!-- Nhóm: Đồ uống -->
+          <li data-category="do-uong">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/do-uong/iced-cacao-latte.jpg" alt="Ly iced cacao latte trên đĩa sứ" width="1200" height="1200" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Iced cacao latte</h3>
+                <p class="product-card__price">55.000đ</p>
+                <p class="product-card__allergens">Dị ứng: sữa</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Iced cacao latte</span></a>
+              </div>
+            </article>
+          </li>
+          <li data-category="do-uong">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/do-uong/matcha-latte.jpg" alt="Ly matcha latte lạnh" width="933" height="1400" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Matcha latte</h3>
+                <p class="product-card__price">55.000đ</p>
+                <p class="product-card__allergens">Dị ứng: sữa</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Matcha latte</span></a>
+              </div>
+            </article>
+          </li>
+          <li data-category="do-uong">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/do-uong/cold-brew.jpg" alt="Ly cold brew phủ bọt" width="736" height="736" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Cold brew</h3>
+                <p class="product-card__price">49.000đ</p>
+                <p class="product-card__allergens">Lưu ý: caffeine</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Cold brew</span></a>
+              </div>
+            </article>
+          </li>
+          <li data-category="do-uong">
+            <article class="product-card">
+              <img class="product-card__image" src="assets/images/do-uong/ca-phe-muoi.jpg" alt="Ly cà phê muối phủ kem" width="720" height="810" loading="lazy">
+              <div class="product-card__body">
+                <h3 class="product-card__title">Cà phê muối</h3>
+                <p class="product-card__price">39.000đ</p>
+                <p class="product-card__allergens">Dị ứng: sữa/kem</p>
+                <a class="btn btn--outline btn--small product-card__button" href="detail.html">Xem chi tiết<span class="visually-hidden"> Cà phê muối</span></a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= MẪU BÁNH KEM THIẾT KẾ (khối mới, 6 ảnh) ================= -->
+    <section class="section section--surface" id="mau-banh-kem" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title" id="gallery-title">Mẫu bánh kem thiết kế</h2>
+          <p class="section-heading__subtitle">Làm theo yêu cầu cho sinh nhật, kỷ niệm – rê chuột hoặc chạm vào ảnh để xem tên mẫu</p>
+        </div>
+
+        <ul class="gallery">
+          <li>
+            <figure class="gallery__item">
+              <img class="gallery__image" src="assets/images/banh-kem/mau-01.jpg" alt="Bánh kem socola phủ cherry tươi, viền kem socola và nơ ruy băng nâu" width="736" height="981" loading="lazy">
+              <figcaption class="gallery__caption">
+                <span class="gallery__name">Bánh socola cherry</span>
+                <a class="btn btn--small" href="contact.html#dat-banh">Đặt mẫu này<span class="visually-hidden">: Bánh socola cherry</span></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="gallery__item">
+              <img class="gallery__image" src="assets/images/banh-kem/mau-02.jpg" alt="Bánh kem dâu tây tươi với lớp kem trắng mềm mịn" width="1080" height="1350" loading="lazy">
+              <figcaption class="gallery__caption">
+                <span class="gallery__name">Bánh kem dâu tây tươi</span>
+                <a class="btn btn--small" href="contact.html#dat-banh">Đặt mẫu này<span class="visually-hidden">: Bánh kem dâu tây tươi</span></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="gallery__item">
+              <img class="gallery__image" src="assets/images/banh-kem/mau-03.jpg" alt="Bánh kem phong cách vintage trang trí cherry và ruy băng kẻ caro" width="720" height="960" loading="lazy">
+              <figcaption class="gallery__caption">
+                <span class="gallery__name">Bánh kem vintage</span>
+                <a class="btn btn--small" href="contact.html#dat-banh">Đặt mẫu này<span class="visually-hidden">: Bánh kem vintage</span></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="gallery__item">
+              <img class="gallery__image" src="assets/images/banh-kem/mau-04.jpg" alt="Bánh socola phủ dâu tây tươi thắt nơ ruy băng đỏ" width="1031" height="1200" loading="lazy">
+              <figcaption class="gallery__caption">
+                <span class="gallery__name">Bánh socola dâu tây nơ đỏ</span>
+                <a class="btn btn--small" href="contact.html#dat-banh">Đặt mẫu này<span class="visually-hidden">: Bánh socola dâu tây nơ đỏ</span></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="gallery__item">
+              <img class="gallery__image" src="assets/images/banh-kem/mau-05.jpg" alt="Hộp 6 bánh cupcake phủ kem tươi và topping bánh quy socola" width="736" height="976" loading="lazy">
+              <figcaption class="gallery__caption">
+                <span class="gallery__name">Hộp 6 cupcake topping bánh quy</span>
+                <a class="btn btn--small" href="contact.html#dat-banh">Đặt mẫu này<span class="visually-hidden">: Hộp 6 cupcake topping bánh quy</span></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="gallery__item">
+              <img class="gallery__image" src="assets/images/banh-kem/mau-06.jpg" alt="Khay 6 bánh cupcake trang trí kem hồng pastel, nơ và hình trái tim" width="718" height="946" loading="lazy">
+              <figcaption class="gallery__caption">
+                <span class="gallery__name">Cupcake hồng pastel</span>
+                <a class="btn btn--small" href="contact.html#dat-banh">Đặt mẫu này<span class="visually-hidden">: Cupcake hồng pastel</span></a>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= BẢNG GIÁ, KÍCH THƯỚC & CỐT BÁNH ================= -->
+    <section class="section" id="bang-gia" aria-labelledby="price-title">
+      <div class="container">
+        <h2 id="price-title">Bảng giá, kích thước &amp; cốt bánh</h2>
+
+        <!-- Bọc bảng trong .table-wrap (overflow-x: auto) để không tràn màn hình mobile -->
+        <div class="table-wrap">
+          <table class="table">
+            <caption class="visually-hidden">Bảng giá tham khảo theo kích thước và cốt bánh</caption>
+            <thead>
+              <tr>
+                <th scope="col">Kích thước</th>
+                <th scope="col">Số người ăn</th>
+                <th scope="col">Cốt bánh</th>
+                <th scope="col">Giá tham khảo</th>
+                <th scope="col">Đặt trước</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>16 cm</td>
+                <td>4–6 người</td>
+                <td>Vani / Socola / Trà xanh</td>
+                <td>350.000đ</td>
+                <td>24–48 giờ</td>
+              </tr>
+              <tr>
+                <td>20 cm</td>
+                <td>8–10 người</td>
+                <td>Vani / Socola / Red Velvet</td>
+                <td>520.000đ</td>
+                <td>24–48 giờ</td>
+              </tr>
+              <tr>
+                <td>24 cm</td>
+                <td>12–16 người</td>
+                <td>Vani / Socola / Dâu tươi</td>
+                <td>790.000đ</td>
+                <td>48 giờ</td>
+              </tr>
+              <tr>
+                <td>Hộp 6 cupcake</td>
+                <td>4–6 người</td>
+                <td>Vani / Socola (mix vị)</td>
+                <td>240.000đ</td>
+                <td>24 giờ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="price-note">* Bánh thiết kế cần đặt trước tối thiểu 24–48 giờ. Xem cảnh báo dị ứng ở từng món.</p>
+      </div>
+    </section>
+
+    <!-- ================= 3 BƯỚC ĐẶT BÁNH ================= -->
+    <section class="section section--surface" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title" id="steps-title">Cách đặt bánh theo yêu cầu</h2>
+          <p class="section-heading__subtitle">Chỉ 3 bước đơn giản để có chiếc bánh đúng ý</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__number" aria-hidden="true">1</span>
+            <div>
+              <h3 class="step__title">Chọn mẫu và kích thước</h3>
+              <p class="step__text">Tham khảo bộ sưu tập bánh kem, chọn kích thước 16 / 20 / 24 cm và cốt bánh yêu thích.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__number" aria-hidden="true">2</span>
+            <div>
+              <h3 class="step__title">Gửi yêu cầu qua form</h3>
+              <p class="step__text">Điền ngày nhận bánh, lời chúc viết lên bánh và thông tin liên hệ tại trang <a href="contact.html#dat-banh">Đặt bánh</a>.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__number" aria-hidden="true">3</span>
+            <div>
+              <h3 class="step__title">Chờ tiệm xác nhận</h3>
+              <p class="step__text">Tiệm liên hệ qua điện thoại/Zalo để chốt mẫu, báo giá chính xác và hẹn giờ giao bánh.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (giống nhau ở 5 trang) ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="footer__logo" href="index.html">
+            <img src="assets/images/logo/logo.png" alt="Berry Bliss Bakery – về trang chủ" width="281" height="192" loading="lazy">
+          </a>
+          <p class="footer__text">Tiệm bánh thủ công với bánh mì lên men tự nhiên, bánh ngọt Pháp và bánh kem thiết kế, làm mới mỗi ngày.</p>
+        </div>
+
+        <nav aria-label="Liên kết nhanh">
+          <h2 class="footer__title">Liên kết nhanh</h2>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">Trang chủ</a></li>
+            <li><a class="footer__link" href="about.html">Giới thiệu</a></li>
+            <li><a class="footer__link" href="detail.html">Chi tiết</a></li>
+            <li><a class="footer__link" href="menu.html">Thực đơn</a></li>
+            <li><a class="footer__link" href="contact.html">Liên hệ</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="footer__title">Thông tin tiệm</h2>
+          <ul class="footer__list">
+            <li>Địa chỉ: 26 Lê Duẩn, P. Bến Nghé, Quận 1, TP. Hồ Chí Minh</li>
+            <li>Giờ mở cửa: 08:30 – 22:00 (mở cửa hằng ngày)</li>
+            <li>Hotline/Zalo: <a class="footer__link" href="tel:0901234567">0901 234 567</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__title">Mạng xã hội</h2>
+          <!-- TODO: thay href bằng [LINK] Facebook, Instagram của tiệm -->
+          <div class="social">
+            <a class="social__link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook của tiệm (mở tab mới)">
+              <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a class="social__link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram của tiệm (mở tab mới)">
+              <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+            </a>
+          </div>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="contact.html#faq">FAQ</a></li>
+            <li><a class="footer__link" href="contact.html#faq">Giao hàng</a></li>
+            <li><a class="footer__link" href="contact.html#faq">Đổi trả</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Berry Bliss Bakery – Đồ án môn Thiết kế Web cơ bản.</p>
+        <p>Hình ảnh: nhóm sưu tầm cho mục đích học tập.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

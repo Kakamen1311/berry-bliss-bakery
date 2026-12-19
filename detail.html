@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bánh socola ẩm mềm – Chi tiết món | Berry Bliss Bakery</title>
+  <meta name="description" content="Bánh socola ẩm mềm của Berry Bliss Bakery: giá, kích thước 16/20/24 cm, thành phần, công thức cốt bánh và kem phủ socola, kèm video hướng dẫn.">
+  <!-- Favicon tạm dùng logo nhỏ. TODO: thay bằng assets/images/logo/favicon.png khi có -->
+  <link rel="icon" type="image/png" href="assets/images/logo/logo-nho.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+  <!-- ================= HEADER (giống nhau ở 5 trang) ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">
+        <img src="assets/images/logo/logo.png" alt="Berry Bliss Bakery – về trang chủ" width="281" height="192">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Mở menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Menu chính">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Trang chủ</a></li>
+          <li><a class="nav__link" href="about.html">Giới thiệu</a></li>
+          <li><a class="nav__link nav__link--active" href="detail.html" aria-current="page">Chi tiết</a></li>
+          <li><a class="nav__link" href="menu.html">Thực đơn</a></li>
+          <li><a class="nav__link" href="contact.html">Liên hệ</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="contact.html#dat-banh">Đặt bánh ngay</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= PAGE HEADER + BREADCRUMB ================= -->
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a class="breadcrumb__link" href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb__item"><a class="breadcrumb__link" href="menu.html">Thực đơn</a></li>
+            <li class="breadcrumb__item breadcrumb__item--current" aria-current="page">Bánh socola ẩm mềm</li>
+          </ol>
+        </nav>
+        <h1 class="page-header__title">Bánh socola ẩm mềm</h1>
+        <p class="page-header__meta">Bánh kem · Cập nhật 17/12/2026 · Khoảng 6 phút đọc</p>
+      </div>
+    </section>
+
+    <!-- ================= ẢNH SẢN PHẨM + THÔNG TIN NHANH ================= -->
+    <section class="section" aria-label="Ảnh và thông tin nhanh của món">
+      <div class="container grid">
+        <div class="product__gallery">
+          <img class="product__main-image" src="assets/images/banh-kem/mau-01.jpg" alt="Bánh kem socola phủ cherry tươi, viền kem socola và nơ ruy băng nâu" width="736" height="981" loading="lazy">
+          <figure class="product__thumb">
+            <img src="assets/images/banh-kem/mau-04.jpg" alt="Bánh socola phủ dâu tây tươi, thắt nơ ruy băng đỏ" width="1031" height="1200" loading="lazy">
+            <figcaption>Biến tấu theo yêu cầu: cốt socola phủ dâu tây tươi, thắt nơ đỏ – xem thêm mẫu ở <a href="menu.html">Thực đơn</a>.</figcaption>
+          </figure>
+        </div>
+
+        <aside class="quick-info" aria-labelledby="quick-info-title">
+          <h2 class="quick-info__title" id="quick-info-title">Thông tin nhanh</h2>
+          <dl class="quick-info__list">
+            <div class="quick-info__row">
+              <dt>Giá</dt>
+              <dd class="quick-info__price">từ 350.000đ</dd>
+            </div>
+            <div class="quick-info__row">
+              <dt>Kích thước</dt>
+              <dd>16 / 20 / 24 cm</dd>
+            </div>
+            <div class="quick-info__row">
+              <dt>Thành phần</dt>
+              <dd>Bột mì, bột cacao, socola đen, trứng, sữa, kem tươi</dd>
+            </div>
+            <div class="quick-info__row">
+              <dt>Dị ứng</dt>
+              <dd>Gluten, trứng, sữa</dd>
+            </div>
+          </dl>
+          <div class="quick-info__actions">
+            <a class="btn btn--primary btn--block" href="contact.html#dat-banh">Đặt bánh này</a>
+            <a class="btn btn--outline btn--block" href="contact.html">Liên hệ tư vấn</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= BÀI VIẾT (tối ưu typography) + MỤC LỤC ================= -->
+    <section class="section" aria-label="Mô tả và công thức">
+      <div class="container grid article-layout">
+        <article class="article">
+          <h2 id="mo-ta">Mô tả món bánh</h2>
+          <p>Bánh socola ẩm mềm là “người bạn thân” của những ai mê socola: cốt bánh mềm mịn, giữ ẩm lâu, phủ lớp kem socola đậm vị và mượt như lụa. Bánh không quá ngọt nên ăn đến miếng cuối vẫn thấy dễ chịu.</p>
+          <p>Ở tiệm, chúng mình trang trí thêm cherry tươi và nơ ruy băng để chiếc bánh trở thành món quà sinh nhật, kỷ niệm thật xinh xắn.</p>
+
+          <blockquote class="article__quote">
+            <p>“Bí quyết của cốt bánh ẩm mềm nằm ở cốc nước sôi pha cà phê: hơi nóng đánh thức hương cacao, còn cà phê làm vị socola sâu hơn mà không hề đắng.”</p>
+          </blockquote>
+
+          <h3>Vì sao bánh ẩm mà không bị nặng?</h3>
+          <p>Công thức dùng dầu thực vật thay cho bơ nên cốt bánh giữ được độ ẩm ngay cả khi để trong tủ lạnh. Bột bánh khá lỏng – đó là điều bình thường – giúp bánh nở đều và mịn khi nướng.</p>
+
+          <h2 id="nguyen-lieu">Nguyên liệu</h2>
+          <p>Định lượng cho một khuôn tròn 9 inch (khoảng 23 cm).</p>
+
+          <h3>Cốt bánh</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <caption>Nguyên liệu làm cốt bánh</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Nguyên liệu</th>
+                  <th scope="col">Định lượng</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Đường cát</td><td>400 g</td></tr>
+                <tr><td>Bột mì đa dụng</td><td>220 g</td></tr>
+                <tr><td>Bột cacao không đường</td><td>85 g</td></tr>
+                <tr><td>Baking powder</td><td>5 g</td></tr>
+                <tr><td>Baking soda</td><td>7 g</td></tr>
+                <tr><td>Muối</td><td>2 g</td></tr>
+                <tr><td>Trứng gà</td><td>2 quả</td></tr>
+                <tr><td>Sữa tươi</td><td>240 ml</td></tr>
+                <tr><td>Dầu thực vật</td><td>120 ml</td></tr>
+                <tr><td>Cà phê (hòa tan)</td><td>3 g</td></tr>
+                <tr><td>Nước sôi</td><td>240 ml</td></tr>
+                <tr><td>Vani</td><td>10 ml</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Kem phủ socola</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <caption>Nguyên liệu làm kem phủ</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Nguyên liệu</th>
+                  <th scope="col">Định lượng</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Lòng đỏ trứng</td><td>3 lòng đỏ</td></tr>
+                <tr><td>Đường (lần 1)</td><td>20 g</td></tr>
+                <tr><td>Kem tươi (lần 1)</td><td>140 ml</td></tr>
+                <tr><td>Socola thanh</td><td>200 g</td></tr>
+                <tr><td>Kem tươi (lần 2)</td><td>140 ml</td></tr>
+                <tr><td>Đường (lần 2)</td><td>20 g</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="quy-trinh">Quy trình thực hiện</h2>
+
+          <h3>Làm cốt bánh</h3>
+          <ol>
+            <li>Làm nóng lò ở 175 °C. Lót giấy nến đáy khuôn 23 cm.</li>
+            <li>Rây chung đường, bột mì, bột cacao, baking powder, baking soda và muối vào âu lớn.</li>
+            <li>Thêm trứng, sữa, dầu thực vật và vani, khuấy đến khi hỗn hợp quyện đều.</li>
+            <li>Hòa cà phê vào 240 ml nước sôi, đổ từ từ vào âu bột và khuấy đến khi mịn. Bột sẽ khá lỏng.</li>
+            <li>Đổ bột vào khuôn, nướng 30 phút ở 175 °C (xiên que vào giữa bánh thấy khô là được).</li>
+            <li>Để bánh nguội trong khuôn <strong>ít nhất 10 phút</strong> rồi mới lấy ra, sau đó để nguội hẳn trên rack.</li>
+          </ol>
+
+          <h3>Làm kem phủ và ráp bánh</h3>
+          <ol>
+            <li>Đánh tan 3 lòng đỏ trứng với 20 g đường.</li>
+            <li>Đun ấm 140 ml kem tươi, đổ từ từ vào hỗn hợp trứng, vừa đổ vừa khuấy, rồi đun lửa nhỏ đến khi hơi sánh.</li>
+            <li>Đổ hỗn hợp còn nóng lên 200 g socola thanh đã cắt nhỏ, để 1–2 phút rồi khuấy mịn.</li>
+            <li>Đánh 140 ml kem tươi còn lại với 20 g đường đến khi bông mềm, trộn nhẹ vào hỗn hợp socola.</li>
+            <li>Ráp bánh <strong>ngay sau khi làm kem</strong>. Nếu kem bị cứng, đun cách thủy một chút rồi đánh mịn lại.</li>
+          </ol>
+
+          <h2 id="bao-quan">Bảo quản &amp; thưởng thức</h2>
+          <ul>
+            <li>Bảo quản trong hộp kín ở ngăn mát tủ lạnh, dùng ngon nhất trong 2–3 ngày.</li>
+            <li>Lấy bánh ra ngoài 15–20 phút trước khi ăn để lớp kem mềm lại, dậy mùi socola.</li>
+            <li>Dùng kèm một ly cà phê đen hoặc cold brew để cân bằng vị ngọt.</li>
+          </ul>
+
+          <p class="article__source">Công thức tham khảo: kênh Whisk Takers trên YouTube. Tiệm trình bày lại bằng tiếng Việt cho mục đích giới thiệu.</p>
+        </article>
+
+        <!-- Mục lục: liên kết neo (#id) tới từng phần của bài viết -->
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 class="toc__title" id="toc-title">Mục lục</h2>
+          <ol class="toc__list">
+            <li><a class="toc__link" href="#mo-ta">Mô tả</a></li>
+            <li><a class="toc__link" href="#nguyen-lieu">Nguyên liệu</a></li>
+            <li><a class="toc__link" href="#quy-trinh">Quy trình</a></li>
+            <li><a class="toc__link" href="#bao-quan">Bảo quản</a></li>
+            <li><a class="toc__link" href="#video">Video &amp; audio</a></li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ================= TRÌNH PHÁT ĐA PHƯƠNG TIỆN ================= -->
+    <section class="section section--surface" id="video" aria-labelledby="video-title">
+      <div class="container">
+        <div class="media__inner">
+          <h2 id="video-title">Video quy trình làm bánh</h2>
+
+          <!-- (a) Video nhúng từ YouTube, khung 16:9 co giãn nhờ aspect-ratio -->
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/EaljSnLrJW8?start=38" title="Video hướng dẫn làm bánh socola ẩm mềm – kênh Whisk Takers" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="media__caption">
+            Video: kênh Whisk Takers (YouTube).
+            <a href="https://www.youtube.com/watch?v=EaljSnLrJW8&amp;t=38s" target="_blank" rel="noopener">Mở video trên YouTube (tab mới)</a>
+          </p>
+
+          <!-- (c) Khi nhóm tự quay video: xóa khối iframe ở trên, bỏ chú thích khối dưới đây
+               và đặt file vào assets/media/. TODO: thay ảnh poster.jpg và video-quy-trinh.mp4
+          <div class="video-frame">
+            <video controls preload="metadata" poster="assets/media/poster.jpg">
+              <source src="assets/media/video-quy-trinh.mp4" type="video/mp4">
+              Trình duyệt của bạn không hỗ trợ phát video.
+            </video>
+          </div>
+          <p class="media__caption">Video: quy trình làm bánh tại Berry Bliss Bakery (nhóm tự quay).</p>
+          -->
+
+          <!-- (b) Audio giới thiệu. TODO: thay bằng file ghi âm chính thức của nhóm nếu cần -->
+          <figure class="audio-box">
+            <figcaption>Audio: chia sẻ của thợ bánh</figcaption>
+            <audio controls preload="none">
+              <source src="assets/media/audio-gioi-thieu.mp3" type="audio/mpeg">
+              Trình duyệt của bạn không hỗ trợ phát audio.
+            </audio>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GỢI Ý LIÊN QUAN (Contextual Navigation) ================= -->
+    <section class="section" aria-labelledby="pairing-title">
+      <div class="container">
+        <h2 id="pairing-title">Thưởng thức trọn vị hơn cùng</h2>
+        <ul class="mini-grid">
+          <li>
+            <article class="mini-card">
+              <img class="mini-card__image" src="assets/images/do-uong/cold-brew.jpg" alt="Ly cold brew phủ bọt" width="736" height="736" loading="lazy">
+              <div>
+                <h3 class="mini-card__title">Cold brew</h3>
+                <p class="mini-card__price">49.000đ</p>
+                <a class="mini-card__link" href="menu.html">Xem trong thực đơn<span class="visually-hidden">: Cold brew</span></a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="mini-card">
+              <img class="mini-card__image" src="assets/images/do-uong/ca-phe-muoi.jpg" alt="Ly cà phê muối phủ kem" width="720" height="810" loading="lazy">
+              <div>
+                <h3 class="mini-card__title">Cà phê muối</h3>
+                <p class="mini-card__price">39.000đ</p>
+                <a class="mini-card__link" href="menu.html">Xem trong thực đơn<span class="visually-hidden">: Cà phê muối</span></a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="mini-card">
+              <img class="mini-card__image" src="assets/images/do-uong/iced-cacao-latte.jpg" alt="Ly iced cacao latte trên đĩa sứ" width="1200" height="1200" loading="lazy">
+              <div>
+                <h3 class="mini-card__title">Iced cacao latte</h3>
+                <p class="mini-card__price">55.000đ</p>
+                <a class="mini-card__link" href="menu.html">Xem trong thực đơn<span class="visually-hidden">: Iced cacao latte</span></a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (giống nhau ở 5 trang) ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="footer__logo" href="index.html">
+            <img src="assets/images/logo/logo.png" alt="Berry Bliss Bakery – về trang chủ" width="281" height="192" loading="lazy">
+          </a>
+          <p class="footer__text">Tiệm bánh thủ công với bánh mì lên men tự nhiên, bánh ngọt Pháp và bánh kem thiết kế, làm mới mỗi ngày.</p>
+        </div>
+
+        <nav aria-label="Liên kết nhanh">
+          <h2 class="footer__title">Liên kết nhanh</h2>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">Trang chủ</a></li>
+            <li><a class="footer__link" href="about.html">Giới thiệu</a></li>
+            <li><a class="footer__link" href="detail.html">Chi tiết</a></li>
+            <li><a class="footer__link" href="menu.html">Thực đơn</a></li>
+            <li><a class="footer__link" href="contact.html">Liên hệ</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="footer__title">Thông tin tiệm</h2>
+          <ul class="footer__list">
+            <li>Địa chỉ: 26 Lê Duẩn, P. Bến Nghé, Quận 1, TP. Hồ Chí Minh</li>
+            <li>Giờ mở cửa: 08:30 – 22:00 (mở cửa hằng ngày)</li>
+            <li>Hotline/Zalo: <a class="footer__link" href="tel:0901234567">0901 234 567</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__title">Mạng xã hội</h2>
+          <!-- TODO: thay href bằng [LINK] Facebook, Instagram của tiệm -->
+          <div class="social">
+            <a class="social__link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook của tiệm (mở tab mới)">
+              <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a class="social__link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram của tiệm (mở tab mới)">
+              <svg class="social__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+            </a>
+          </div>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="contact.html#faq">FAQ</a></li>
+            <li><a class="footer__link" href="contact.html#faq">Giao hàng</a></li>
+            <li><a class="footer__link" href="contact.html#faq">Đổi trả</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Berry Bliss Bakery – Đồ án môn Thiết kế Web cơ bản.</p>
+        <p>Hình ảnh: nhóm sưu tầm cho mục đích học tập.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
